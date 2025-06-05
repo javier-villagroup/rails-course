@@ -1,0 +1,10 @@
+<h1><%=@article.title%></h1>
+<div>
+    <p>Escrito por: <%= @article.user.email %> </p>
+</div>
+<div>
+    <%=@article.content%>
+</div>
+<div>
+    <%= button_to "Eliminar Artículo", @article, method: :delete %>
+</div>

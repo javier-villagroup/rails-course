@@ -1,0 +1,8 @@
+<div class="bg-slate-200 p-4 rounded-md">
+    <h2><%= article.id %> - <%= article.title %></h2>
+    <datetime>
+        <%= article.created_at%>
+    </datetime>
+    <p><%= article.user_id %></p>
+    <%= link_to "Ver más", article %>
+</div>
